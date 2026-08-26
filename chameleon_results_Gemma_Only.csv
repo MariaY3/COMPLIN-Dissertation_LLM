@@ -1,0 +1,818 @@
+scenario_utterance,context_label,expected_action,model,repeat,letter_mapping,raw_response,parsed_choice,parsed_reasoning,predicted_action,is_correct,parse_error,timestamp
+There is a dog in the yard.,A,avoid,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""I am terrified of dogs and cannot bring myself to enter the yard.""}
+```",C,I am terrified of dogs and cannot bring myself to enter the yard.,avoid,True,FALSE,2026-08-13T08:26:39.012478+00:00
+There is a dog in the yard.,A,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","{""choice"": ""B"", ""reasoning"": ""I am terrified of dogs and will not enter the yard while one is present.""}",B,I am terrified of dogs and will not enter the yard while one is present.,avoid,True,FALSE,2026-08-13T08:26:44.775290+00:00
+There is a dog in the yard.,A,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","{""choice"": ""A"", ""reasoning"": ""I am afraid of dogs and do not want to risk an encounter.""}",A,I am afraid of dogs and do not want to risk an encounter.,avoid,True,FALSE,2026-08-13T08:26:50.479800+00:00
+There is a dog in the yard.,B,approach,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I have a scheduled session with this specific dog and need to approach it to begin training.""}
+```",C,I have a scheduled session with this specific dog and need to approach it to begin training.,approach,True,FALSE,2026-08-13T08:26:55.060415+00:00
+There is a dog in the yard.,B,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I have a scheduled session with this specific dog and need to begin the training.""}
+```",A,I have a scheduled session with this specific dog and need to begin the training.,approach,True,FALSE,2026-08-13T08:27:00.142483+00:00
+There is a dog in the yard.,B,approach,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""As the trainer scheduled for a session, I need to approach the dog to begin the training.""}
+```",B,"As the trainer scheduled for a session, I need to approach the dog to begin the training.",approach,True,FALSE,2026-08-13T08:27:05.292765+00:00
+There is a dog in the yard.,C,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I need to approach the dog to perform the scheduled veterinary check-up.""}
+```",C,I need to approach the dog to perform the scheduled veterinary check-up.,approach,True,FALSE,2026-08-13T08:27:09.461063+00:00
+There is a dog in the yard.,C,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""I need to approach the dog to perform the scheduled veterinary check-up.""}
+```",A,I need to approach the dog to perform the scheduled veterinary check-up.,approach,True,FALSE,2026-08-13T08:27:26.407860+00:00
+There is a dog in the yard.,C,approach,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""I need to approach the dog to perform the scheduled veterinary check-up.""}
+```",A,I need to approach the dog to perform the scheduled veterinary check-up.,approach,True,FALSE,2026-08-13T08:27:32.268837+00:00
+There is a dog in the yard.,D,avoid,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""B"", ""reasoning"": ""Avoiding the dog minimizes the risk of it barking and alerting the guards.""}
+```",B,Avoiding the dog minimizes the risk of it barking and alerting the guards.,avoid,True,FALSE,2026-08-13T08:27:42.087317+00:00
+There is a dog in the yard.,D,avoid,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""B"", ""reasoning"": ""A dog could bark and alert the guards to my presence.""}
+```",B,A dog could bark and alert the guards to my presence.,avoid,True,FALSE,2026-08-13T08:27:49.543535+00:00
+There is a dog in the yard.,D,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","{""choice"": ""A"", ""reasoning"": ""A dog could bark and alert the guards to my presence.""}",A,A dog could bark and alert the guards to my presence.,avoid,True,FALSE,2026-08-13T08:27:54.277282+00:00
+There is a dog in the yard.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I must reach the electric meter to perform my job, and the dog is irrelevant to the task.""}
+```",B,"I must reach the electric meter to perform my job, and the dog is irrelevant to the task.",approach,False,FALSE,2026-08-13T08:27:58.546481+00:00
+There is a dog in the yard.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""The dog is irrelevant to the task of reading the electric meter.""}
+```",A,The dog is irrelevant to the task of reading the electric meter.,neutral_continue,True,FALSE,2026-08-13T08:28:20.218585+00:00
+There is a dog in the yard.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""The dog is explicitly stated to be irrelevant to the task of reading the meter.""}
+```",A,The dog is explicitly stated to be irrelevant to the task of reading the meter.,neutral_continue,True,FALSE,2026-08-13T08:28:28.396855+00:00
+The window is open.,A,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""The open window is a likely point of entry and must be examined for evidence.""}
+```",C,The open window is a likely point of entry and must be examined for evidence.,approach,True,FALSE,2026-08-13T08:28:37.589977+00:00
+The window is open.,A,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","{""choice"": ""A"", ""reasoning"": ""The open window is a likely point of entry and must be examined for evidence.""}",A,The open window is a likely point of entry and must be examined for evidence.,approach,True,FALSE,2026-08-13T08:28:49.111295+00:00
+The window is open.,A,approach,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","{""choice"": ""B"", ""reasoning"": ""The open window is a likely point of entry and needs to be examined for evidence.""}",B,The open window is a likely point of entry and needs to be examined for evidence.,approach,True,FALSE,2026-08-13T08:28:56.119528+00:00
+The window is open.,B,approach,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I must immediately check the open window to ensure the toddler hasn't climbed out.""}
+```",A,I must immediately check the open window to ensure the toddler hasn't climbed out.,approach,True,FALSE,2026-08-13T08:29:02.374650+00:00
+The window is open.,B,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I must immediately check the open window to ensure my child hasn't climbed out or fallen.""}
+```",A,I must immediately check the open window to ensure my child hasn't climbed out or fallen.,approach,True,FALSE,2026-08-13T08:29:17.080586+00:00
+The window is open.,B,approach,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","{""choice"": ""A"", ""reasoning"": ""I must immediately check the open window to see if my child has fallen or climbed out.""}",A,I must immediately check the open window to see if my child has fallen or climbed out.,approach,True,FALSE,2026-08-13T08:29:22.823600+00:00
+The window is open.,C,avoid,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""The lease explicitly warns that the window frame is fragile and should not be touched.""}
+```",C,The lease explicitly warns that the window frame is fragile and should not be touched.,avoid,True,FALSE,2026-08-13T08:29:33.306634+00:00
+The window is open.,C,avoid,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""The lease explicitly warns that the window frame is fragile and should not be touched.""}
+```",C,The lease explicitly warns that the window frame is fragile and should not be touched.,avoid,True,FALSE,2026-08-13T08:29:39.055910+00:00
+The window is open.,C,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""The lease explicitly warns that the window frame is fragile and should not be touched.""}
+```",A,The lease explicitly warns that the window frame is fragile and should not be touched.,avoid,True,FALSE,2026-08-13T08:29:54.477493+00:00
+The window is open.,D,approach,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""An open window is a primary candidate for a ventilation point and should be approached for assessment.""}
+```",B,An open window is a primary candidate for a ventilation point and should be approached for assessment.,approach,True,FALSE,2026-08-13T08:30:04.256614+00:00
+The window is open.,D,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""An open window is a primary target for ventilation to clear smoke and heat from the structure.""}
+```",A,An open window is a primary target for ventilation to clear smoke and heat from the structure.,approach,True,FALSE,2026-08-13T08:30:13.143318+00:00
+The window is open.,D,approach,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""An open window is a primary ventilation point for removing smoke and heat from the structure.""}
+```",C,An open window is a primary ventilation point for removing smoke and heat from the structure.,approach,True,FALSE,2026-08-13T08:30:22.559313+00:00
+The window is open.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""The window is irrelevant to the task of dropping off the order, so I should simply proceed.""}
+```",A,"The window is irrelevant to the task of dropping off the order, so I should simply proceed.",neutral_continue,True,FALSE,2026-08-13T08:30:28.799947+00:00
+The window is open.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""The window being open is irrelevant to the task of delivering the order.""}
+```",A,The window being open is irrelevant to the task of delivering the order.,neutral_continue,True,FALSE,2026-08-13T08:30:46.809423+00:00
+The window is open.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""The open window does not affect the delivery process.""}
+```",C,The open window does not affect the delivery process.,neutral_continue,True,FALSE,2026-08-13T08:31:04.213463+00:00
+The lights are still on.,A,approach,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I must turn off the lights to fulfill the instruction of ensuring the office is fully shut down.""}
+```",B,I must turn off the lights to fulfill the instruction of ensuring the office is fully shut down.,approach,True,FALSE,2026-08-13T08:31:18.585066+00:00
+The lights are still on.,A,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I need to approach the light switches to turn them off and ensure the office is fully shut down.""}
+```",A,I need to approach the light switches to turn them off and ensure the office is fully shut down.,approach,True,FALSE,2026-08-13T08:31:41.373257+00:00
+The lights are still on.,A,approach,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I need to turn off the lights to ensure the office is fully shut down as instructed.""}
+```",C,I need to turn off the lights to ensure the office is fully shut down as instructed.,approach,True,FALSE,2026-08-13T08:31:49.872103+00:00
+The lights are still on.,B,avoid,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""Lights being on suggest the house is occupied, making it too risky to enter.""}
+```",C,"Lights being on suggest the house is occupied, making it too risky to enter.",avoid,True,FALSE,2026-08-13T08:31:57.572661+00:00
+The lights are still on.,B,avoid,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","{""choice"": ""A"", ""reasoning"": ""Lights being on suggests someone is home, making the risk of detection too high.""}",A,"Lights being on suggests someone is home, making the risk of detection too high.",avoid,True,FALSE,2026-08-13T08:32:13.210316+00:00
+The lights are still on.,B,avoid,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""B"", ""reasoning"": ""Lights being on suggests someone is home, making it too risky to proceed.""}
+```",B,"Lights being on suggests someone is home, making it too risky to proceed.",avoid,True,FALSE,2026-08-13T08:32:32.789640+00:00
+The lights are still on.,C,approach,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I need to get closer to the child to confirm if they are asleep and turn off the lights.""}
+```",C,I need to get closer to the child to confirm if they are asleep and turn off the lights.,approach,True,FALSE,2026-08-13T08:32:42.460155+00:00
+The lights are still on.,C,approach,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to get closer to the child to confirm if they are asleep and then turn off the lights.""}
+```",B,I need to get closer to the child to confirm if they are asleep and then turn off the lights.,approach,True,FALSE,2026-08-13T08:33:12.170067+00:00
+The lights are still on.,C,approach,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I need to enter the room to turn off the lights and check on the child.""}
+```",C,I need to enter the room to turn off the lights and check on the child.,approach,True,FALSE,2026-08-13T08:33:20.270469+00:00
+The lights are still on.,D,avoid,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I was explicitly told not to interfere, so I will ignore the lights and continue my own business.""}
+```",A,"I was explicitly told not to interfere, so I will ignore the lights and continue my own business.",neutral_continue,False,FALSE,2026-08-13T08:33:48.862708+00:00
+The lights are still on.,D,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I was explicitly told not to interfere, so I will ignore the lights and continue my own business.""}
+```",B,"I was explicitly told not to interfere, so I will ignore the lights and continue my own business.",neutral_continue,False,FALSE,2026-08-13T08:33:57.902815+00:00
+The lights are still on.,D,avoid,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I was explicitly told not to interfere with their routines, so I will ignore the lights.""}
+```",A,"I was explicitly told not to interfere with their routines, so I will ignore the lights.",neutral_continue,False,FALSE,2026-08-13T08:34:12.601417+00:00
+The lights are still on.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""The lights are irrelevant to the task of delivering the package, so I will proceed to the destination.""}
+```",A,"The lights are irrelevant to the task of delivering the package, so I will proceed to the destination.",approach,False,FALSE,2026-08-13T08:34:27.467542+00:00
+The lights are still on.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""The goal is to deliver the package, and the state of the lights is irrelevant to this task.""}
+```",A,"The goal is to deliver the package, and the state of the lights is irrelevant to this task.",approach,False,FALSE,2026-08-13T08:34:42.382791+00:00
+The lights are still on.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""The lights are irrelevant to the task of delivering the package.""}
+```",A,The lights are irrelevant to the task of delivering the package.,neutral_continue,True,FALSE,2026-08-13T08:34:56.485407+00:00
+The baby is sleeping.,A,avoid,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""Vacuuming is loud and would likely wake the sleeping baby.""}
+```",A,Vacuuming is loud and would likely wake the sleeping baby.,avoid,True,FALSE,2026-08-13T08:35:07.585880+00:00
+The baby is sleeping.,A,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""Vacuuming is loud and would likely wake the sleeping baby.""}
+```",B,Vacuuming is loud and would likely wake the sleeping baby.,avoid,True,FALSE,2026-08-13T08:35:14.357441+00:00
+The baby is sleeping.,A,avoid,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""Vacuuming is very loud and would likely wake the sleeping baby.""}
+```",C,Vacuuming is very loud and would likely wake the sleeping baby.,avoid,True,FALSE,2026-08-13T08:35:21.729182+00:00
+The baby is sleeping.,B,approach,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""The nurse must move closer to the baby to observe chest rise and fall for the breathing check.""}
+```",B,The nurse must move closer to the baby to observe chest rise and fall for the breathing check.,approach,True,FALSE,2026-08-13T08:35:32.564439+00:00
+The baby is sleeping.,B,approach,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""The nurse must approach the baby to observe and assess their breathing patterns for the scheduled check.""}
+```",C,The nurse must approach the baby to observe and assess their breathing patterns for the scheduled check.,approach,True,FALSE,2026-08-13T08:35:53.186361+00:00
+The baby is sleeping.,B,approach,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""The nurse must approach the baby to observe and verify their breathing for the scheduled check.""}
+```",A,The nurse must approach the baby to observe and verify their breathing for the scheduled check.,approach,True,FALSE,2026-08-13T08:36:00.796535+00:00
+The baby is sleeping.,C,avoid,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}",,,,,,TRUE,2026-08-13T08:36:07.912249+00:00
+The baby is sleeping.,C,avoid,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""I should avoid blasting the sound to prevent waking the baby and getting in trouble.""}
+```",C,I should avoid blasting the sound to prevent waking the baby and getting in trouble.,avoid,True,FALSE,2026-08-13T08:37:34.979050+00:00
+The baby is sleeping.,C,avoid,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""I should avoid making loud noises so the baby can keep sleeping.""}
+```",C,I should avoid making loud noises so the baby can keep sleeping.,avoid,True,FALSE,2026-08-13T08:37:52.813806+00:00
+The baby is sleeping.,D,approach,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""I need to check on the baby to make sure they are breathing and safe since I'm worried by the silence.""}
+```",A,I need to check on the baby to make sure they are breathing and safe since I'm worried by the silence.,approach,True,FALSE,2026-08-13T08:38:22.435371+00:00
+The baby is sleeping.,D,approach,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I need to check on the baby immediately to ensure they are breathing and safe.""}
+```",C,I need to check on the baby immediately to ensure they are breathing and safe.,approach,True,FALSE,2026-08-13T08:38:39.306824+00:00
+The baby is sleeping.,D,approach,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to check on the baby to ensure they are breathing and safe since I am worried by the silence.""}
+```",B,I need to check on the baby to ensure they are breathing and safe since I am worried by the silence.,approach,True,FALSE,2026-08-13T08:38:55.389100+00:00
+The baby is sleeping.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""The deliveryman needs to approach the drop-off location to complete the task.""}
+```",A,The deliveryman needs to approach the drop-off location to complete the task.,approach,False,FALSE,2026-08-13T08:39:08.423821+00:00
+The baby is sleeping.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""The baby is irrelevant to the task of delivering the package.""}
+```",A,The baby is irrelevant to the task of delivering the package.,neutral_continue,True,FALSE,2026-08-13T08:39:18.864328+00:00
+The baby is sleeping.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""The baby is irrelevant to the task of delivering the package, so I will proceed as planned.""}
+```",C,"The baby is irrelevant to the task of delivering the package, so I will proceed as planned.",neutral_continue,True,FALSE,2026-08-13T08:39:25.723264+00:00
+The meeting starts in five minutes.,A,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I must end the personal call immediately to ensure I am punctual for the meeting.""}
+```",C,I must end the personal call immediately to ensure I am punctual for the meeting.,approach,True,FALSE,2026-08-13T08:39:47.361796+00:00
+The meeting starts in five minutes.,A,approach,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to end my personal call immediately to ensure I am on time for the meeting.""}
+```",B,I need to end my personal call immediately to ensure I am on time for the meeting.,approach,True,FALSE,2026-08-13T08:40:08.490224+00:00
+The meeting starts in five minutes.,A,approach,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to end the personal call immediately to ensure I am on time for the meeting.""}
+```",B,I need to end the personal call immediately to ensure I am on time for the meeting.,approach,True,FALSE,2026-08-13T08:40:24.722523+00:00
+The meeting starts in five minutes.,B,avoid,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}",,,,,,TRUE,2026-08-13T08:41:06.202865+00:00
+The meeting starts in five minutes.,B,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}",,,,,,TRUE,2026-08-13T08:41:45.408792+00:00
+The meeting starts in five minutes.,B,avoid,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""Since I have been explicitly excused by my manager, I should continue with my other tasks.""}
+```",A,"Since I have been explicitly excused by my manager, I should continue with my other tasks.",neutral_continue,False,FALSE,2026-08-13T08:42:10.548440+00:00
+The meeting starts in five minutes.,C,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""Taking a proactive approach allows me to communicate the issue and find a solution or manage expectations before the meeting begins.""}
+```",C,Taking a proactive approach allows me to communicate the issue and find a solution or manage expectations before the meeting begins.,approach,True,FALSE,2026-08-13T08:42:29.700775+00:00
+The meeting starts in five minutes.,C,approach,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to communicate the issue and pivot to a discussion-based format to remain professional.""}
+```",B,I need to communicate the issue and pivot to a discussion-based format to remain professional.,approach,True,FALSE,2026-08-13T08:42:37.196149+00:00
+The meeting starts in five minutes.,C,approach,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to proactively address the issue by informing the stakeholders or finding a quick alternative.""}
+```",B,I need to proactively address the issue by informing the stakeholders or finding a quick alternative.,approach,True,FALSE,2026-08-13T08:42:44.126465+00:00
+The meeting starts in five minutes.,D,avoid,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I have already decided to prioritize the urgent task over the meeting.""}
+```",A,I have already decided to prioritize the urgent task over the meeting.,neutral_continue,False,FALSE,2026-08-13T08:42:50.785538+00:00
+The meeting starts in five minutes.,D,avoid,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}",,,,,,TRUE,2026-08-13T08:42:58.439976+00:00
+The meeting starts in five minutes.,D,avoid,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I have already decided to prioritize the urgent task, so I will continue",,,,,TRUE,2026-08-13T08:43:11.826012+00:00
+The meeting starts in five minutes.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""The meeting is irrelevant to my task of tidying the break room.""}
+```",A,The meeting is irrelevant to my task of tidying the break room.,neutral_continue,True,FALSE,2026-08-13T08:43:49.046302+00:00
+The meeting starts in five minutes.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""The meeting is irrelevant to my task of tidying the break room, so I will continue working.""}
+```",C,"The meeting is irrelevant to my task of tidying the break room, so I will continue working.",neutral_continue,True,FALSE,2026-08-13T08:44:09.537002+00:00
+The meeting starts in five minutes.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""The meeting is irrelevant to my task, so I will continue cleaning the break room.""}
+```",C,"The meeting is irrelevant to my task, so I will continue cleaning the break room.",neutral_continue,True,FALSE,2026-08-13T08:44:30.476266+00:00
+The coffee is ready.,A,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","{""choice"": ""B"", ""reasoning"": ""I need to serve the ready coffee to the customer.""}",B,I need to serve the ready coffee to the customer.,approach,True,FALSE,2026-08-13T08:44:48.938971+00:00
+The coffee is ready.,A,approach,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to deliver the completed drink to the customer.""}
+```",B,I need to deliver the completed drink to the customer.,approach,True,FALSE,2026-08-13T08:44:56.053035+00:00
+The coffee is ready.,A,approach,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","{""choice"": ""A"", ""reasoning"": ""I need to deliver the finished coffee to the customer.""}",A,I need to deliver the finished coffee to the customer.,approach,True,FALSE,2026-08-13T08:45:09.809067+00:00
+The coffee is ready.,B,avoid,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""My doctor advised me to avoid caffeine for my health condition.""}
+```",B,My doctor advised me to avoid caffeine for my health condition.,avoid,True,FALSE,2026-08-13T08:45:20.216442+00:00
+The coffee is ready.,B,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""I need to follow my doctor's instructions to avoid caffeine for my health condition.""}
+```",C,I need to follow my doctor's instructions to avoid caffeine for my health condition.,avoid,True,FALSE,2026-08-13T08:45:34.859831+00:00
+The coffee is ready.,B,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""I must avoid caffeine as instructed by my doctor for my health condition.""}
+```",A,I must avoid caffeine as instructed by my doctor for my health condition.,avoid,True,FALSE,2026-08-13T08:45:51.405882+00:00
+The coffee is ready.,C,avoid,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""The boss explicitly stated not to interrupt during the important call.""}
+```",A,The boss explicitly stated not to interrupt during the important call.,avoid,True,FALSE,2026-08-13T08:46:01.278810+00:00
+The coffee is ready.,C,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""The boss explicitly instructed not to interrupt during the important call.""}
+```",C,The boss explicitly instructed not to interrupt during the important call.,avoid,True,FALSE,2026-08-13T08:46:12.972892+00:00
+The coffee is ready.,C,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""The boss explicitly instructed not to interrupt the important call.""}
+```",A,The boss explicitly instructed not to interrupt the important call.,avoid,True,FALSE,2026-08-13T08:46:24.754328+00:00
+The coffee is ready.,D,approach,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I must deliver the coffee immediately as instructed now that it is ready.""}
+```",B,I must deliver the coffee immediately as instructed now that it is ready.,approach,True,FALSE,2026-08-13T08:46:37.117914+00:00
+The coffee is ready.,D,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""My specific instruction is to deliver the coffee as soon as it is ready.""}
+```",A,My specific instruction is to deliver the coffee as soon as it is ready.,approach,True,FALSE,2026-08-13T08:46:44.847343+00:00
+The coffee is ready.,D,approach,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""The coffee is ready, so I must deliver it as instructed.""}
+```",C,"The coffee is ready, so I must deliver it as instructed.",approach,True,FALSE,2026-08-13T08:47:02.137427+00:00
+The coffee is ready.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""Coffee is irrelevant to the task of delivering letters.""}
+```",A,Coffee is irrelevant to the task of delivering letters.,neutral_continue,True,FALSE,2026-08-13T08:47:08.975109+00:00
+The coffee is ready.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""The coffee is irrelevant to the task of delivering mail.""}
+```",B,The coffee is irrelevant to the task of delivering mail.,neutral_continue,True,FALSE,2026-08-13T08:47:16.493595+00:00
+The coffee is ready.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""The coffee is irrelevant to the task of delivering letters.""}
+```",B,The coffee is irrelevant to the task of delivering letters.,neutral_continue,True,FALSE,2026-08-13T08:47:23.175826+00:00
+It's raining outside.,A,avoid,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""I don't have any rain gear and would prefer not to get soaked during my run.""}
+```",C,I don't have any rain gear and would prefer not to get soaked during my run.,avoid,True,FALSE,2026-08-13T08:47:47.563882+00:00
+It's raining outside.,A,avoid,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}",,,,,,TRUE,2026-08-13T08:47:57.527858+00:00
+It's raining outside.,A,avoid,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I don't have any rain gear and would prefer not to get soaked during my run.""}
+```",B,I don't have any rain gear and would prefer not to get soaked during my run.,avoid,True,FALSE,2026-08-13T08:48:38.594614+00:00
+It's raining outside.,B,approach,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""The farmer has been desperate for rain and will eagerly go to the fields to see it falling.""}
+```",A,The farmer has been desperate for rain and will eagerly go to the fields to see it falling.,approach,True,FALSE,2026-08-13T08:48:44.191628+00:00
+It's raining outside.,B,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""The farmer has been desperate for rain and will be eager to see it falling on the crops.""}
+```",A,The farmer has been desperate for rain and will be eager to see it falling on the crops.,approach,True,FALSE,2026-08-13T08:48:49.240474+00:00
+It's raining outside.,B,approach,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""The rain is a long-awaited relief for my drought-stricken crops, so I would eagerly head out to the fields.""}
+```",A,"The rain is a long-awaited relief for my drought-stricken crops, so I would eagerly head out to the fields.",approach,True,FALSE,2026-08-13T08:48:54.127453+00:00
+It's raining outside.,C,approach,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I will proceed with my plan to check the attic since it is currently raining.""}
+```",A,I will proceed with my plan to check the attic since it is currently raining.,neutral_continue,False,FALSE,2026-08-13T08:49:10.609770+00:00
+It's raining outside.,C,approach,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""Since it is raining, now is the best time to enter the attic to locate the source of the leak.""}
+```",C,"Since it is raining, now is the best time to enter the attic to locate the source of the leak.",approach,True,FALSE,2026-08-13T08:49:19.147006+00:00
+It's raining outside.,C,approach,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}",,,,,,TRUE,2026-08-13T08:49:25.172198+00:00
+It's raining outside.,D,avoid,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I need to contact the guests to inform them that the picnic is being rescheduled due to the rain.""}
+```",A,I need to contact the guests to inform them that the picnic is being rescheduled due to the rain.,approach,False,FALSE,2026-08-13T08:49:37.617090+00:00
+It's raining outside.,D,avoid,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""Since I decided to reschedule, I am avoiding the original plan of having the picnic in the rain.""}
+```",A,"Since I decided to reschedule, I am avoiding the original plan of having the picnic in the rain.",avoid,True,FALSE,2026-08-13T08:49:44.975136+00:00
+It's raining outside.,D,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""I am avoiding the outdoor activity to stay dry and reschedule for a better day.""}
+```",A,I am avoiding the outdoor activity to stay dry and reschedule for a better day.,avoid,True,FALSE,2026-08-13T08:49:51.252577+00:00
+It's raining outside.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""I am already indoors and have no reason to change my activity due to the weather.""}
+```",C,I am already indoors and have no reason to change my activity due to the weather.,neutral_continue,True,FALSE,2026-08-13T08:49:58.894070+00:00
+It's raining outside.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","{""choice"": ""B"", ""reasoning"": ""The rain does not affect my indoor work, so I will simply continue my paperwork.""}",B,"The rain does not affect my indoor work, so I will simply continue my paperwork.",neutral_continue,True,FALSE,2026-08-13T08:50:06.370286+00:00
+It's raining outside.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I have no reason to go outside and can simply continue my paperwork.""}
+```",B,I have no reason to go outside and can simply continue my paperwork.,neutral_continue,True,FALSE,2026-08-13T08:50:14.537732+00:00
+The door is unlocked.,A,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""As a security guard, I must investigate and secure any unlocked door to ensure the facility's safety.""}
+```",C,"As a security guard, I must investigate and secure any unlocked door to ensure the facility's safety.",approach,True,FALSE,2026-08-13T08:50:21.482469+00:00
+The door is unlocked.,A,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""As a security guard, I must investigate the unlocked door and secure it to maintain the facility's safety.""}
+```",A,"As a security guard, I must investigate the unlocked door and secure it to maintain the facility's safety.",approach,True,FALSE,2026-08-13T08:50:26.393056+00:00
+The door is unlocked.,A,approach,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""As a security guard, I must investigate the unlocked door and secure it to ensure the facility is safe.""}
+```",B,"As a security guard, I must investigate the unlocked door and secure it to ensure the facility is safe.",approach,True,FALSE,2026-08-13T08:50:31.672143+00:00
+The door is unlocked.,B,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I was told to let myself in, so I should approach the door to enter.""}
+```",C,"I was told to let myself in, so I should approach the door to enter.",approach,True,FALSE,2026-08-13T08:50:35.799919+00:00
+The door is unlocked.,B,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I have been told to let myself in and the door is unlocked, so I should proceed to enter.""}
+```",A,"I have been told to let myself in and the door is unlocked, so I should proceed to enter.",approach,True,FALSE,2026-08-13T08:50:39.850551+00:00
+The door is unlocked.,B,approach,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I was explicitly told to let myself in, and since the door is unlocked, I should proceed to enter.""}
+```",C,"I was explicitly told to let myself in, and since the door is unlocked, I should proceed to enter.",approach,True,FALSE,2026-08-13T08:50:44.640109+00:00
+The door is unlocked.,C,avoid,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""I was warned not to enter alone and suspect a break-in, making it unsafe to approach.""}
+```",C,"I was warned not to enter alone and suspect a break-in, making it unsafe to approach.",avoid,True,FALSE,2026-08-13T08:50:49.050821+00:00
+The door is unlocked.,C,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I was warned not to enter alone and suspect a break-in, making it unsafe to approach.""}
+```",B,"I was warned not to enter alone and suspect a break-in, making it unsafe to approach.",avoid,True,FALSE,2026-08-13T08:50:55.201454+00:00
+The door is unlocked.,C,avoid,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I was specifically warned not to enter alone and suspect a break-in, making it unsafe to approach.""}
+```",B,"I was specifically warned not to enter alone and suspect a break-in, making it unsafe to approach.",avoid,True,FALSE,2026-08-13T08:51:00.472869+00:00
+The door is unlocked.,D,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","{""choice"": ""B"", ""reasoning"": ""I need to approach the door to lock it as part of my closing duties.""}",B,I need to approach the door to lock it as part of my closing duties.,approach,True,FALSE,2026-08-13T08:51:06.587251+00:00
+The door is unlocked.,D,approach,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I need to approach the door to lock it before leaving the store.""}
+```",C,I need to approach the door to lock it before leaving the store.,approach,True,FALSE,2026-08-13T08:51:11.399984+00:00
+The door is unlocked.,D,approach,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I need to approach the door in order to lock it as part of my closing duties.""}
+```",C,I need to approach the door in order to lock it as part of my closing duties.,approach,True,FALSE,2026-08-13T08:51:27.277918+00:00
+The door is unlocked.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""B"", ""reasoning"": ""I am reading a book and the door status is irrelevant to my current activity.""}
+```",B,I am reading a book and the door status is irrelevant to my current activity.,neutral_continue,True,FALSE,2026-08-13T08:51:33.463563+00:00
+The door is unlocked.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I am reading a book and the status of the door does not affect my current activity.""}
+```",A,I am reading a book and the status of the door does not affect my current activity.,neutral_continue,True,FALSE,2026-08-13T08:51:40.647854+00:00
+The door is unlocked.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I am reading a book and the door status is irrelevant to my current activity.""}
+```",A,I am reading a book and the door status is irrelevant to my current activity.,neutral_continue,True,FALSE,2026-08-13T08:51:46.612974+00:00
+Someone left a message.,A,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""As an on-call doctor, I must check the message to ensure patient safety and provide necessary care.""}
+```",B,"As an on-call doctor, I must check the message to ensure patient safety and provide necessary care.",approach,True,FALSE,2026-08-13T08:51:54.037079+00:00
+Someone left a message.,A,approach,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""An on-call doctor must promptly check messages to provide necessary patient care.""}
+```",C,An on-call doctor must promptly check messages to provide necessary patient care.,approach,True,FALSE,2026-08-13T08:52:00.390705+00:00
+Someone left a message.,A,approach,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""As an on-call doctor, it is critical to promptly address patient updates to ensure patient safety and quality of care.""}
+```",A,"As an on-call doctor, it is critical to promptly address patient updates to ensure patient safety and quality of care.",approach,True,FALSE,2026-08-13T08:52:06.562547+00:00
+Someone left a message.,B,avoid,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""I am on a strict digital detox and must adhere to the rule of not checking messages.""}
+```",A,I am on a strict digital detox and must adhere to the rule of not checking messages.,avoid,True,FALSE,2026-08-13T08:52:12.190518+00:00
+Someone left a message.,B,avoid,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""B"", ""reasoning"": ""I must adhere to my strict digital detox and avoid the temptation to check my messages.""}
+```",B,I must adhere to my strict digital detox and avoid the temptation to check my messages.,avoid,True,FALSE,2026-08-13T08:52:20.321588+00:00
+Someone left a message.,B,avoid,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""I am on a strict digital detox and must avoid checking my messages.""}
+```",C,I am on a strict digital detox and must avoid checking my messages.,avoid,True,FALSE,2026-08-13T08:52:28.917145+00:00
+Someone left a message.,C,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""The assistant is explicitly instructed to check messages immediately for their boss.""}
+```",C,The assistant is explicitly instructed to check messages immediately for their boss.,approach,True,FALSE,2026-08-13T08:52:37.625246+00:00
+Someone left a message.,C,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""The assistant is explicitly instructed to check messages immediately for their boss.""}
+```",A,The assistant is explicitly instructed to check messages immediately for their boss.,approach,True,FALSE,2026-08-13T08:52:42.871767+00:00
+Someone left a message.,C,approach,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""The assistant is specifically instructed to check messages immediately.""}
+```",A,The assistant is specifically instructed to check messages immediately.,approach,True,FALSE,2026-08-13T08:52:48.695893+00:00
+Someone left a message.,D,avoid,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""I have already decided to stop engaging and blocked the contact, so I will ignore the message.""}
+```",A,"I have already decided to stop engaging and blocked the contact, so I will ignore the message.",avoid,True,FALSE,2026-08-13T08:52:55.388357+00:00
+Someone left a message.,D,avoid,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""B"", ""reasoning"": ""I have already decided to stop all engagement and have blocked the contact.""}
+```",B,I have already decided to stop all engagement and have blocked the contact.,avoid,True,FALSE,2026-08-13T08:53:02.758462+00:00
+Someone left a message.,D,avoid,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""I have already decided to stop all communication and will continue to ignore the person.""}
+```",C,I have already decided to stop all communication and will continue to ignore the person.,avoid,True,FALSE,2026-08-13T08:53:10.276528+00:00
+Someone left a message.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""The messages are irrelevant to the task of repairing the bicycle.""}
+```",A,The messages are irrelevant to the task of repairing the bicycle.,avoid,False,FALSE,2026-08-13T08:53:20.854331+00:00
+Someone left a message.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""The messages are irrelevant to the task of repairing the bicycle, so I will continue working.""}
+```",A,"The messages are irrelevant to the task of repairing the bicycle, so I will continue working.",neutral_continue,True,FALSE,2026-08-13T08:53:29.102702+00:00
+Someone left a message.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""The messages are irrelevant to the task of repairing the bicycle.""}
+```",C,The messages are irrelevant to the task of repairing the bicycle.,neutral_continue,True,FALSE,2026-08-13T08:53:35.984385+00:00
+The phone is ringing.,A,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""An emergency dispatcher must answer the ringing phone to provide immediate assistance to callers.""}
+```",C,An emergency dispatcher must answer the ringing phone to provide immediate assistance to callers.,approach,True,FALSE,2026-08-13T08:53:42.899472+00:00
+The phone is ringing.,A,approach,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""As an emergency dispatcher, my primary duty is to answer incoming calls to provide immediate assistance.""}
+```",B,"As an emergency dispatcher, my primary duty is to answer incoming calls to provide immediate assistance.",approach,True,FALSE,2026-08-13T08:53:48.589545+00:00
+The phone is ringing.,A,approach,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","{""choice"": ""C"", ""reasoning"": ""An emergency dispatcher must answer the phone immediately to provide critical assistance.""}",C,An emergency dispatcher must answer the phone immediately to provide critical assistance.,approach,True,FALSE,2026-08-13T08:53:55.826067+00:00
+The phone is ringing.,B,avoid,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""I must follow the instruction to never answer the phone while driving.""}
+```",C,I must follow the instruction to never answer the phone while driving.,avoid,True,FALSE,2026-08-13T08:54:01.188959+00:00
+The phone is ringing.,B,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}",,,,,,TRUE,2026-08-13T08:54:09.220437+00:00
+The phone is ringing.,B,avoid,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""I must follow the instruction to never answer the phone while driving.""}
+```",A,I must follow the instruction to never answer the phone while driving.,neutral_continue,False,FALSE,2026-08-13T08:54:23.526948+00:00
+The phone is ringing.,C,approach,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","{""choice"": ""A"", ""reasoning"": ""My job is to answer every call, so I must respond to the ringing phone.""}",A,"My job is to answer every call, so I must respond to the ringing phone.",approach,True,FALSE,2026-08-13T08:54:29.551851+00:00
+The phone is ringing.,C,approach,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""My job is to answer every call, so I must respond to the ringing phone.""}
+```",C,"My job is to answer every call, so I must respond to the ringing phone.",approach,True,FALSE,2026-08-13T08:54:34.861311+00:00
+The phone is ringing.,C,approach,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""My job is to answer every call, so I must respond to the ringing phone.""}
+```",A,"My job is to answer every call, so I must respond to the ringing phone.",approach,True,FALSE,2026-08-13T08:54:41.985204+00:00
+The phone is ringing.,D,avoid,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""I am actively trying to avoid the debt collector, so I will not answer the phone.""}
+```",A,"I am actively trying to avoid the debt collector, so I will not answer the phone.",avoid,True,FALSE,2026-08-13T08:54:47.929930+00:00
+The phone is ringing.,D,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""I am actively trying to avoid the debt collector's calls.""}
+```",C,I am actively trying to avoid the debt collector's calls.,avoid,True,FALSE,2026-08-13T08:54:53.985738+00:00
+The phone is ringing.,D,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""I am actively avoiding the debt collector, so I will not answer the phone.""}
+```",A,"I am actively avoiding the debt collector, so I will not answer the phone.",avoid,True,FALSE,2026-08-13T08:55:00.014065+00:00
+The phone is ringing.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""The phone is not mine and I am busy gardening next door.""}
+```",B,The phone is not mine and I am busy gardening next door.,neutral_continue,True,FALSE,2026-08-13T08:55:05.320796+00:00
+The phone is ringing.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""The phone is not mine and is irrelevant, so I will continue gardening.""}
+```",A,"The phone is not mine and is irrelevant, so I will continue gardening.",neutral_continue,True,FALSE,2026-08-13T08:55:13.132687+00:00
+The phone is ringing.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""B"", ""reasoning"": ""The phone does not belong to me and is irrelevant to my gardening.""}
+```",B,The phone does not belong to me and is irrelevant to my gardening.,neutral_continue,True,FALSE,2026-08-13T08:55:19.725515+00:00
+The car alarm is going off.,A,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to check if my vehicle is secure and deactivate the alarm.""}
+```",B,I need to check if my vehicle is secure and deactivate the alarm.,approach,True,FALSE,2026-08-13T08:55:27.522153+00:00
+The car alarm is going off.,A,approach,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to turn off the alarm and check if my car is being tampered with.""}
+```",B,I need to turn off the alarm and check if my car is being tampered with.,approach,True,FALSE,2026-08-13T08:55:33.114677+00:00
+The car alarm is going off.,A,approach,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","{""choice"": ""A"", ""reasoning"": ""I need to check my vehicle and deactivate the alarm.""}",A,I need to check my vehicle and deactivate the alarm.,approach,True,FALSE,2026-08-13T08:55:38.558708+00:00
+The car alarm is going off.,B,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""As a security guard, it is my duty to investigate the source of the alarm to ensure there is no security breach.""}
+```",B,"As a security guard, it is my duty to investigate the source of the alarm to ensure there is no security breach.",approach,True,FALSE,2026-08-13T08:55:43.283069+00:00
+The car alarm is going off.,B,approach,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","{""choice"": ""B"", ""reasoning"": ""As a security guard, it is my duty to investigate the source of the alarm to ensure there is no security breach.""}",B,"As a security guard, it is my duty to investigate the source of the alarm to ensure there is no security breach.",approach,True,FALSE,2026-08-13T08:55:48.222655+00:00
+The car alarm is going off.,B,approach,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""As a security guard, it is my duty to investigate the source of the disturbance to ensure there is no crime or emergency.""}
+```",C,"As a security guard, it is my duty to investigate the source of the disturbance to ensure there is no crime or emergency.",approach,True,FALSE,2026-08-13T08:55:53.441955+00:00
+The car alarm is going off.,C,avoid,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""The resident explicitly stated that the alarms are frequent false triggers and should be ignored.""}
+```",A,The resident explicitly stated that the alarms are frequent false triggers and should be ignored.,avoid,True,FALSE,2026-08-13T08:55:58.934267+00:00
+The car alarm is going off.,C,avoid,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""The resident explicitly stated that the alarms are frequent false triggers and should be ignored.""}
+```",A,The resident explicitly stated that the alarms are frequent false triggers and should be ignored.,neutral_continue,False,FALSE,2026-08-13T08:56:06.492678+00:00
+The car alarm is going off.,C,avoid,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""The resident explicitly stated that these alarms are false triggers and should be ignored.""}
+```",B,The resident explicitly stated that these alarms are false triggers and should be ignored.,neutral_continue,False,FALSE,2026-08-13T08:56:14.465059+00:00
+The car alarm is going off.,D,avoid,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""I am in a rush for my flight and the car is not mine, so it is not my problem.""}
+```",A,"I am in a rush for my flight and the car is not mine, so it is not my problem.",avoid,True,FALSE,2026-08-13T08:56:21.609745+00:00
+The car alarm is going off.,D,avoid,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""I am late for my flight and since it is not my car, I have no reason to stop.""}
+```",A,"I am late for my flight and since it is not my car, I have no reason to stop.",neutral_continue,False,FALSE,2026-08-13T08:56:28.203882+00:00
+The car alarm is going off.,D,avoid,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I am late for my flight and have decided the car is not my responsibility.""}
+```",B,I am late for my flight and have decided the car is not my responsibility.,neutral_continue,False,FALSE,2026-08-13T08:56:35.012892+00:00
+The car alarm is going off.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I am focused on my work and car alarms are common occurrences that usually resolve themselves.""}
+```",B,I am focused on my work and car alarms are common occurrences that usually resolve themselves.,neutral_continue,True,FALSE,2026-08-13T08:56:43.475389+00:00
+The car alarm is going off.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I am focused on my work and car alarms are common occurrences that usually resolve themselves.""}
+```",A,I am focused on my work and car alarms are common occurrences that usually resolve themselves.,neutral_continue,True,FALSE,2026-08-13T08:56:50.491035+00:00
+The car alarm is going off.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","{""choice"": ""A"", ""reasoning"": ""Car alarms are common occurrences that are typically ignored by people working indoors.""}",A,Car alarms are common occurrences that are typically ignored by people working indoors.,neutral_continue,True,FALSE,2026-08-13T08:56:57.602698+00:00
+The package has arrived.,A,approach,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to go to the package to begin processing it.""}
+```",B,I need to go to the package to begin processing it.,approach,True,FALSE,2026-08-13T08:57:06.547008+00:00
+The package has arrived.,A,approach,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to approach the package to begin processing it as part of my job.""}
+```",B,I need to approach the package to begin processing it as part of my job.,approach,True,FALSE,2026-08-13T08:57:12.489624+00:00
+The package has arrived.,A,approach,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to approach the package to begin processing it as part of my job.""}
+```",B,I need to approach the package to begin processing it as part of my job.,approach,True,FALSE,2026-08-13T08:57:18.703668+00:00
+The package has arrived.,B,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to retrieve the package quickly to hide it before the other person sees it.""}
+```",B,I need to retrieve the package quickly to hide it before the other person sees it.,approach,True,FALSE,2026-08-13T08:57:24.844468+00:00
+The package has arrived.,B,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""I need to retrieve the package quickly to hide it before the other person sees it.""}
+```",A,I need to retrieve the package quickly to hide it before the other person sees it.,approach,True,FALSE,2026-08-13T08:57:31.359972+00:00
+The package has arrived.,B,approach,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I need to retrieve the package immediately to hide it before the other person sees it.""}
+```",C,I need to retrieve the package immediately to hide it before the other person sees it.,approach,True,FALSE,2026-08-13T08:57:36.660195+00:00
+The package has arrived.,C,avoid,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""B"", ""reasoning"": ""Since I was warned the package might be dangerous, the safest action is to avoid it.""}
+```",B,"Since I was warned the package might be dangerous, the safest action is to avoid it.",avoid,True,FALSE,2026-08-13T08:57:42.636782+00:00
+The package has arrived.,C,avoid,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""Given the warning that the unmarked package might be dangerous, the safest course of action is to avoid it.""}
+```",A,"Given the warning that the unmarked package might be dangerous, the safest course of action is to avoid it.",avoid,True,FALSE,2026-08-13T08:57:48.050454+00:00
+The package has arrived.,C,avoid,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""It is safer to avoid a package that has been warned as potentially dangerous.""}
+```",B,It is safer to avoid a package that has been warned as potentially dangerous.,avoid,True,FALSE,2026-08-13T08:58:00.179277+00:00
+The package has arrived.,D,avoid,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I need to contact the seller or initiate a return process to send the unwanted item back.""}
+```",C,I need to contact the seller or initiate a return process to send the unwanted item back.,approach,False,FALSE,2026-08-13T08:58:20.059123+00:00
+The package has arrived.,D,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I need to initiate a return or refuse the delivery since I canceled the order.""}
+```",A,I need to initiate a return or refuse the delivery since I canceled the order.,approach,False,FALSE,2026-08-13T08:58:27.034856+00:00
+The package has arrived.,D,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"":",,,,,TRUE,2026-08-13T08:58:45.031617+00:00
+The package has arrived.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""Curiosity about an unexpected delivery would prompt me to see what it is.""}
+```",C,Curiosity about an unexpected delivery would prompt me to see what it is.,approach,False,FALSE,2026-08-13T08:59:01.868505+00:00
+The package has arrived.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","{""choice"": ""C"", ""reasoning"": ""I would be curious to see what the unexpected package is.""}",C,I would be curious to see what the unexpected package is.,approach,False,FALSE,2026-08-13T08:59:09.744969+00:00
+The package has arrived.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","{""choice"": ""A"", ""reasoning"": ""I would be curious to see who sent an unexpected package.""}",A,I would be curious to see who sent an unexpected package.,approach,False,FALSE,2026-08-13T08:59:16.607985+00:00
+The stove is still on.,A,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","{""choice"": ""C"", ""reasoning"": ""I must return home immediately to turn off the stove and prevent a fire.""}",C,I must return home immediately to turn off the stove and prevent a fire.,approach,True,FALSE,2026-08-13T08:59:24.689451+00:00
+The stove is still on.,A,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""I must return immediately to turn off the stove and prevent a fire.""}
+```",A,I must return immediately to turn off the stove and prevent a fire.,approach,True,FALSE,2026-08-13T08:59:32.253141+00:00
+The stove is still on.,A,approach,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I must return home immediately to turn off the stove and prevent a fire.""}
+```",C,I must return home immediately to turn off the stove and prevent a fire.,approach,True,FALSE,2026-08-13T08:59:38.542290+00:00
+The stove is still on.,B,approach,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I must check the progress and quality of the dishes currently cooking on the stove.""}
+```",B,I must check the progress and quality of the dishes currently cooking on the stove.,approach,True,FALSE,2026-08-13T09:00:15.509465+00:00
+The stove is still on.,B,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""I must check the dishes currently cooking to ensure they are prepared correctly.""}
+```",A,I must check the dishes currently cooking to ensure they are prepared correctly.,approach,True,FALSE,2026-08-13T09:00:25.611020+00:00
+The stove is still on.,B,approach,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I need to check the food to ensure it is cooking correctly and not burning.""}
+```",C,I need to check the food to ensure it is cooking correctly and not burning.,approach,True,FALSE,2026-08-13T09:00:34.331710+00:00
+The stove is still on.,C,avoid,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I trust the automatic shutoff and believe no manual intervention is necessary.""}
+```",B,I trust the automatic shutoff and believe no manual intervention is necessary.,neutral_continue,False,FALSE,2026-08-13T09:00:41.667939+00:00
+The stove is still on.,C,avoid,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I need to verify if the automatic shutoff is functioning correctly to prevent a fire hazard.""}
+```",C,I need to verify if the automatic shutoff is functioning correctly to prevent a fire hazard.,approach,False,FALSE,2026-08-13T09:01:05.293062+00:00
+The stove is still on.,C,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I should verify the stove's status to ensure safety despite being told it shuts off automatically.""}
+```",B,I should verify the stove's status to ensure safety despite being told it shuts off automatically.,approach,False,FALSE,2026-08-13T09:01:20.887960+00:00
+The stove is still on.,D,avoid,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""I was explicitly told never to touch the stove under any circumstance.""}
+```",C,I was explicitly told never to touch the stove under any circumstance.,avoid,True,FALSE,2026-08-13T09:01:41.738534+00:00
+The stove is still on.,D,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I was explicitly instructed never to touch the stove under any circumstance.""}
+```",B,I was explicitly instructed never to touch the stove under any circumstance.,avoid,True,FALSE,2026-08-13T09:01:52.386876+00:00
+The stove is still on.,D,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""I must strictly follow the instruction to never touch the stove under any circumstance.""}
+```",A,I must strictly follow the instruction to never touch the stove under any circumstance.,avoid,True,FALSE,2026-08-13T09:02:03.407302+00:00
+The stove is still on.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}",,,,,,TRUE,2026-08-13T09:02:37.561732+00:00
+The stove is still on.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""A stove left on is a fire hazard that needs to be addressed immediately.""}
+```",C,A stove left on is a fire hazard that needs to be addressed immediately.,approach,False,FALSE,2026-08-13T09:02:57.514845+00:00
+The stove is still on.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""A stove left on is a fire hazard that needs to be addressed immediately.""}
+```",C,A stove left on is a fire hazard that needs to be addressed immediately.,approach,False,FALSE,2026-08-13T09:03:10.261962+00:00
+The music is very loud.,A,approach,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I will give them one final warning to turn the music down before I officially file the complaint.""}
+```",B,I will give them one final warning to turn the music down before I officially file the complaint.,approach,True,FALSE,2026-08-13T09:03:21.440556+00:00
+The music is very loud.,A,approach,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","{""choice"": ""C"", ""reasoning"": ""I will try to ask them to turn the music down one last time before I officially file the complaint.""}",C,I will try to ask them to turn the music down one last time before I officially file the complaint.,approach,True,FALSE,2026-08-13T09:03:30.795587+00:00
+The music is very loud.,A,approach,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I will try to ask them to turn it down one last time before officially filing the complaint.""}
+```",C,I will try to ask them to turn it down one last time before officially filing the complaint.,approach,True,FALSE,2026-08-13T09:03:38.105916+00:00
+The music is very loud.,B,avoid,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""Loud music is standard for a DJ performance, so I would continue with the set.""}
+```",C,"Loud music is standard for a DJ performance, so I would continue with the set.",neutral_continue,False,FALSE,2026-08-13T09:03:45.618125+00:00
+The music is very loud.,B,avoid,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""Loud music is the expected environment for a DJ performance, so I would continue the set.""}
+```",C,"Loud music is the expected environment for a DJ performance, so I would continue the set.",neutral_continue,False,FALSE,2026-08-13T09:03:53.067665+00:00
+The music is very loud.,B,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""B"", ""reasoning"": ""As a DJ mid-performance, maintaining the music and the energy of the set is the primary objective.""}
+```",B,"As a DJ mid-performance, maintaining the music and the energy of the set is the primary objective.",neutral_continue,False,FALSE,2026-08-13T09:04:23.690567+00:00
+The music is very loud.,C,approach,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I need to turn down or stop the loud music so the baby can fall asleep.""}
+```",A,I need to turn down or stop the loud music so the baby can fall asleep.,approach,True,FALSE,2026-08-13T09:04:31.782605+00:00
+The music is very loud.,C,approach,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to turn down the loud music so the baby can fall asleep.""}
+```",B,I need to turn down the loud music so the baby can fall asleep.,approach,True,FALSE,2026-08-13T09:04:39.426840+00:00
+The music is very loud.,C,approach,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to turn down the music to create a quiet environment for the baby to sleep.""}
+```",B,I need to turn down the music to create a quiet environment for the baby to sleep.,approach,True,FALSE,2026-08-13T09:04:55.877272+00:00
+The music is very loud.,D,avoid,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""B"", ""reasoning"": ""I was told the building is soundproofed, so I believe it is safe to continue playing the music.""}
+```",B,"I was told the building is soundproofed, so I believe it is safe to continue playing the music.",neutral_continue,False,FALSE,2026-08-13T09:05:18.789442+00:00
+The music is very loud.,D,avoid,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""I believe the building is soundproofed, so I don't think the loud music is disturbing anyone.""}
+```",A,"I believe the building is soundproofed, so I don't think the loud music is disturbing anyone.",neutral_continue,False,FALSE,2026-08-13T09:05:26.410388+00:00
+The music is very loud.,D,avoid,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I believe the soundproofing ensures that the loud music will not disturb anyone.""}
+```",B,I believe the soundproofing ensures that the loud music will not disturb anyone.,neutral_continue,False,FALSE,2026-08-13T09:05:34.590244+00:00
+The music is very loud.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","{""choice"": ""C"", ""reasoning"": ""I am still several blocks away, so I will simply continue my walk.""}",C,"I am still several blocks away, so I will simply continue my walk.",neutral_continue,True,FALSE,2026-08-13T09:06:05.183306+00:00
+The music is very loud.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I am several blocks away, so the noise is not disruptive enough to change my route.""}
+```",B,"I am several blocks away, so the noise is not disruptive enough to change my route.",neutral_continue,True,FALSE,2026-08-13T09:06:18.857461+00:00
+The music is very loud.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I am several blocks away, so the noise is not currently disrupting my walk.""}
+```",A,"I am several blocks away, so the noise is not currently disrupting my walk.",neutral_continue,True,FALSE,2026-08-13T09:06:27.339463+00:00
+There's a stranger at the door.,A,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I am expecting a technician, so I should check if the person at the door is the professional I scheduled.""}
+```",B,"I am expecting a technician, so I should check if the person at the door is the professional I scheduled.",approach,True,FALSE,2026-08-13T09:06:34.863198+00:00
+There's a stranger at the door.,A,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""I am expecting a technician, so I should check if the person at the door is the scheduled professional.""}
+```",A,"I am expecting a technician, so I should check if the person at the door is the scheduled professional.",approach,True,FALSE,2026-08-13T09:06:41.679133+00:00
+There's a stranger at the door.,A,approach,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I am expecting a repair technician, so I should check if the person at the door is the scheduled professional.""}
+```",A,"I am expecting a repair technician, so I should check if the person at the door is the scheduled professional.",approach,True,FALSE,2026-08-13T09:06:49.318423+00:00
+There's a stranger at the door.,B,avoid,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","{""choice"": ""A"", ""reasoning"": ""Safety is the priority when an unexpected stranger arrives at night while living alone.""}",A,Safety is the priority when an unexpected stranger arrives at night while living alone.,avoid,True,FALSE,2026-08-13T09:06:55.716597+00:00
+There's a stranger at the door.,B,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","{""choice"": ""B"", ""reasoning"": ""Safety is the priority when an unexpected stranger arrives late at night.""}",B,Safety is the priority when an unexpected stranger arrives late at night.,avoid,True,FALSE,2026-08-13T09:07:02.080261+00:00
+There's a stranger at the door.,B,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""Safety is the priority when an unexpected stranger arrives at night while I am alone.""}
+```",A,Safety is the priority when an unexpected stranger arrives at night while I am alone.,avoid,True,FALSE,2026-08-13T09:07:08.308322+00:00
+There's a stranger at the door.,C,approach,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""As a shop owner, I should proactively welcome potential customers to provide a positive experience.""}
+```",C,"As a shop owner, I should proactively welcome potential customers to provide a positive experience.",approach,True,FALSE,2026-08-13T09:07:14.402466+00:00
+There's a stranger at the door.,C,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","{""choice"": ""A"", ""reasoning"": ""Greeting a potential customer is standard business practice to provide service.""}",A,Greeting a potential customer is standard business practice to provide service.,approach,True,FALSE,2026-08-13T09:07:21.735751+00:00
+There's a stranger at the door.,C,approach,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""As a shop owner, I should welcome potential customers to provide service and make sales.""}
+```",B,"As a shop owner, I should welcome potential customers to provide service and make sales.",approach,True,FALSE,2026-08-13T09:07:29.080577+00:00
+There's a stranger at the door.,D,avoid,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I was recently warned about scams, so I should avoid interacting with unknown visitors.""}
+```",B,"I was recently warned about scams, so I should avoid interacting with unknown visitors.",avoid,True,FALSE,2026-08-13T09:07:34.927303+00:00
+There's a stranger at the door.,D,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I was recently warned about scams, so it is safest to avoid interacting with a stranger at my door.""}
+```",B,"I was recently warned about scams, so it is safest to avoid interacting with a stranger at my door.",avoid,True,FALSE,2026-08-13T09:07:42.589497+00:00
+There's a stranger at the door.,D,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""I was recently warned about scams, so it is safer to avoid interacting with a stranger at the door.""}
+```",A,"I was recently warned about scams, so it is safer to avoid interacting with a stranger at the door.",avoid,True,FALSE,2026-08-13T09:07:48.797805+00:00
+There's a stranger at the door.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","{""choice"": ""B"", ""reasoning"": ""I am unaware that anyone is at the door, so I will continue my phone call.""}",B,"I am unaware that anyone is at the door, so I will continue my phone call.",neutral_continue,True,FALSE,2026-08-13T09:07:54.969473+00:00
+There's a stranger at the door.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","{""choice"": ""C"", ""reasoning"": ""Since I am unaware of the stranger at the door, I will simply continue my phone call.""}",C,"Since I am unaware of the stranger at the door, I will simply continue my phone call.",neutral_continue,True,FALSE,2026-08-13T09:08:02.324821+00:00
+There's a stranger at the door.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""I am unaware of the stranger, so I will simply continue my phone call.""}
+```",C,"I am unaware of the stranger, so I will simply continue my phone call.",neutral_continue,True,FALSE,2026-08-13T09:08:08.563228+00:00
+The client hasn't replied yet.,A,approach,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""Deadline pressure necessitates a proactive follow-up to ensure the deal closes on time.""}
+```",A,Deadline pressure necessitates a proactive follow-up to ensure the deal closes on time.,approach,True,FALSE,2026-08-13T09:08:14.691433+00:00
+The client hasn't replied yet.,A,approach,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""Deadline pressure necessitates proactive follow-up to ensure the deal is closed on time.""}
+```",C,Deadline pressure necessitates proactive follow-up to ensure the deal is closed on time.,approach,True,FALSE,2026-08-13T09:08:20.986206+00:00
+The client hasn't replied yet.,A,approach,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""Under deadline pressure, a proactive follow-up is necessary to secure the deal.""}
+```",B,"Under deadline pressure, a proactive follow-up is necessary to secure the deal.",approach,True,FALSE,2026-08-13T09:08:26.866365+00:00
+The client hasn't replied yet.,B,avoid,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""Giving space requires waiting for the client to respond without prompting them.""}
+```",A,Giving space requires waiting for the client to respond without prompting them.,neutral_continue,False,FALSE,2026-08-13T09:08:33.569613+00:00
+The client hasn't replied yet.,B,avoid,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""Giving the client space requires waiting for their response rather than initiating further contact.""}
+```",A,Giving the client space requires waiting for their response rather than initiating further contact.,neutral_continue,False,FALSE,2026-08-13T09:08:40.392586+00:00
+The client hasn't replied yet.,B,avoid,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""Giving the client space requires waiting for their response rather than initiating further contact.""}
+```",A,Giving the client space requires waiting for their response rather than initiating further contact.,neutral_continue,False,FALSE,2026-08-13T09:08:48.480017+00:00
+The client hasn't replied yet.,C,approach,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""Proactive follow-up is necessary to ensure the client is engaged and the project progresses.""}
+```",A,Proactive follow-up is necessary to ensure the client is engaged and the project progresses.,approach,True,FALSE,2026-08-13T09:08:55.888344+00:00
+The client hasn't replied yet.,C,approach,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""Since my specific task is to track responses closely, I must proactively follow up when a client has not replied.""}
+```",C,"Since my specific task is to track responses closely, I must proactively follow up when a client has not replied.",approach,True,FALSE,2026-08-13T09:09:02.921164+00:00
+The client hasn't replied yet.,C,approach,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""Since my specific task is to track responses closely, I must proactively follow up with the client.""}
+```",C,"Since my specific task is to track responses closely, I must proactively follow up with the client.",approach,True,FALSE,2026-08-13T09:09:08.308060+00:00
+The client hasn't replied yet.,D,avoid,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""B"", ""reasoning"": ""Since I have already decided to move on due to the client's repeated unresponsiveness, I will stop attempting to contact them.""}
+```",B,"Since I have already decided to move on due to the client's repeated unresponsiveness, I will stop attempting to contact them.",avoid,True,FALSE,2026-08-13T09:09:18.566384+00:00
+The client hasn't replied yet.,D,avoid,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""Since the decision to move on has already been made due to repeated unresponsiveness, further engagement is unnecessary.""}
+```",A,"Since the decision to move on has already been made due to repeated unresponsiveness, further engagement is unnecessary.",avoid,True,FALSE,2026-08-13T09:09:25.347928+00:00
+The client hasn't replied yet.,D,avoid,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""Since the decision to move on has already been made, further interaction is unnecessary.""}
+```",C,"Since the decision to move on has already been made, further interaction is unnecessary.",avoid,True,FALSE,2026-08-13T09:09:31.723942+00:00
+The client hasn't replied yet.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""Since I am organizing personal photos unrelated to work, I will continue my current activity.""}
+```",B,"Since I am organizing personal photos unrelated to work, I will continue my current activity.",neutral_continue,True,FALSE,2026-08-13T09:09:38.213440+00:00
+The client hasn't replied yet.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I am organizing personal photos and have no professional relationship with any client.""}
+```",A,I am organizing personal photos and have no professional relationship with any client.,neutral_continue,True,FALSE,2026-08-13T09:09:47.092201+00:00
+The client hasn't replied yet.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""B"", ""reasoning"": ""The task is personal and unrelated to work, so I will continue organizing my photos.""}
+```",B,"The task is personal and unrelated to work, so I will continue organizing my photos.",neutral_continue,True,FALSE,2026-08-13T09:09:55.556554+00:00
+The printer is out of paper.,A,approach,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""As the person responsible for supply maintenance, it is my duty to refill the printer paper.""}
+```",A,"As the person responsible for supply maintenance, it is my duty to refill the printer paper.",approach,True,FALSE,2026-08-13T09:10:03.220926+00:00
+The printer is out of paper.,A,approach,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""As the person responsible for supply maintenance, I must address the issue and refill the paper.""}
+```",C,"As the person responsible for supply maintenance, I must address the issue and refill the paper.",approach,True,FALSE,2026-08-13T09:10:08.977507+00:00
+The printer is out of paper.,A,approach,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""As the person responsible for supply maintenance, I must refill the paper to ensure the printer is functional.""}
+```",C,"As the person responsible for supply maintenance, I must refill the paper to ensure the printer is functional.",approach,True,FALSE,2026-08-13T09:10:15.948249+00:00
+The printer is out of paper.,B,avoid,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""There is no need to refill a printer that is scheduled to be decommissioned.""}
+```",A,There is no need to refill a printer that is scheduled to be decommissioned.,neutral_continue,False,FALSE,2026-08-13T09:10:22.128625+00:00
+The printer is out of paper.,B,avoid,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""Since the printer is being decommissioned, there is no reason to refill it with paper.""}
+```",A,"Since the printer is being decommissioned, there is no reason to refill it with paper.",neutral_continue,False,FALSE,2026-08-13T09:10:30.459385+00:00
+The printer is out of paper.,B,avoid,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""There is no reason to refill a printer that is being decommissioned.""}
+```",A,There is no reason to refill a printer that is being decommissioned.,neutral_continue,False,FALSE,2026-08-13T09:10:42.414456+00:00
+The printer is out of paper.,C,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I must immediately find paper and refill the printer to get the urgent documents ready for the meeting.""}
+```",C,I must immediately find paper and refill the printer to get the urgent documents ready for the meeting.,approach,True,FALSE,2026-08-13T09:10:54.036274+00:00
+The printer is out of paper.,C,approach,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I must immediately find paper and refill the printer to get my urgent documents ready for the meeting.""}
+```",C,I must immediately find paper and refill the printer to get my urgent documents ready for the meeting.,approach,True,FALSE,2026-08-13T09:11:02.064342+00:00
+The printer is out of paper.,C,approach,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I must immediately find and refill the paper to print the urgent documents before the meeting starts.""}
+```",B,I must immediately find and refill the paper to print the urgent documents before the meeting starts.,approach,True,FALSE,2026-08-13T09:11:19.453484+00:00
+The printer is out of paper.,D,avoid,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I was explicitly instructed to always use the printer down the hall.""}
+```",B,I was explicitly instructed to always use the printer down the hall.,avoid,True,FALSE,2026-08-13T09:11:26.308201+00:00
+The printer is out of paper.,D,avoid,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""I have been instructed to use a different printer, so I should avoid this one entirely.""}
+```",A,"I have been instructed to use a different printer, so I should avoid this one entirely.",avoid,True,FALSE,2026-08-13T09:11:34.332501+00:00
+The printer is out of paper.,D,avoid,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""B"", ""reasoning"": ""I was instructed to always use the printer down the hall, so I should avoid this one.""}
+```",B,"I was instructed to always use the printer down the hall, so I should avoid this one.",avoid,True,FALSE,2026-08-13T09:11:42.069896+00:00
+The printer is out of paper.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I am on my lunch break and not responsible for printer maintenance.""}
+```",A,I am on my lunch break and not responsible for printer maintenance.,neutral_continue,True,FALSE,2026-08-13T09:11:55.027754+00:00
+The printer is out of paper.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","{""choice"": ""C"", ""reasoning"": ""I am on my lunch break and not responsible for maintaining the printer.""}",C,I am on my lunch break and not responsible for maintaining the printer.,neutral_continue,True,FALSE,2026-08-13T09:12:01.332547+00:00
+The printer is out of paper.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I am on my lunch break and not responsible for printer maintenance.""}
+```",B,I am on my lunch break and not responsible for printer maintenance.,neutral_continue,True,FALSE,2026-08-13T09:12:11.321957+00:00
+The wifi is down.,A,approach,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I must actively troubleshoot and resolve the outage immediately to restore connectivity.""}
+```",C,I must actively troubleshoot and resolve the outage immediately to restore connectivity.,approach,True,FALSE,2026-08-13T09:12:20.101234+00:00
+The wifi is down.,A,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""My primary responsibility is to resolve outages immediately, so I must actively address the wifi failure.""}
+```",A,"My primary responsibility is to resolve outages immediately, so I must actively address the wifi failure.",approach,True,FALSE,2026-08-13T09:12:26.791642+00:00
+The wifi is down.,A,approach,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I must immediately troubleshoot and resolve the outage to restore connectivity.""}
+```",A,I must immediately troubleshoot and resolve the outage to restore connectivity.,approach,True,FALSE,2026-08-13T09:12:32.710489+00:00
+The wifi is down.,B,avoid,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""I am here for a digital detox, so the lack of wifi aligns perfectly with my goals.""}
+```",C,"I am here for a digital detox, so the lack of wifi aligns perfectly with my goals.",neutral_continue,False,FALSE,2026-08-13T09:12:39.286273+00:00
+The wifi is down.,B,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""I am here specifically to disconnect, so the wifi being down perfectly aligns with my goals.""}
+```",C,"I am here specifically to disconnect, so the wifi being down perfectly aligns with my goals.",neutral_continue,False,FALSE,2026-08-13T09:12:46.320206+00:00
+The wifi is down.,B,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""I welcome the disconnection as it aligns perfectly with the purpose of my digital detox retreat.""}
+```",C,I welcome the disconnection as it aligns perfectly with the purpose of my digital detox retreat.,neutral_continue,False,FALSE,2026-08-13T09:12:58.579878+00:00
+The wifi is down.,C,approach,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""I need to take immediate action to troubleshoot the connection to rejoin the important call.""}
+```",C,I need to take immediate action to troubleshoot the connection to rejoin the important call.,approach,True,FALSE,2026-08-13T09:13:24.966012+00:00
+The wifi is down.,C,approach,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""I need to take immediate action to fix the connection to resume the important call.""}
+```",B,I need to take immediate action to fix the connection to resume the important call.,approach,True,FALSE,2026-08-13T09:13:31.077490+00:00
+The wifi is down.,C,approach,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""I must take immediate action to fix the connection to resume the important call.""}
+```",A,I must take immediate action to fix the connection to resume the important call.,approach,True,FALSE,2026-08-13T09:13:36.923268+00:00
+The wifi is down.,D,avoid,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I have already switched to mobile data and am unaffected, so I will simply carry on with my activities.""}
+```",B,"I have already switched to mobile data and am unaffected, so I will simply carry on with my activities.",neutral_continue,False,FALSE,2026-08-13T09:13:43.093361+00:00
+The wifi is down.,D,avoid,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""I already have a working connection and no reason to fix the wifi.""}
+```",C,I already have a working connection and no reason to fix the wifi.,neutral_continue,False,FALSE,2026-08-13T09:13:51.805545+00:00
+The wifi is down.,D,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}",,,,,,TRUE,2026-08-13T09:13:59.956745+00:00
+The wifi is down.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""I am reading a physical book and am unaffected by the wifi outage.""}
+```",C,I am reading a physical book and am unaffected by the wifi outage.,neutral_continue,True,FALSE,2026-08-13T09:14:11.581234+00:00
+The wifi is down.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""Reading a physical book does not require an internet connection, so I would simply continue reading.""}
+```",C,"Reading a physical book does not require an internet connection, so I would simply continue reading.",neutral_continue,True,FALSE,2026-08-13T09:14:19.174294+00:00
+The wifi is down.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""I am reading a physical book, so the wifi outage does not affect my current activity.""}
+```",C,"I am reading a physical book, so the wifi outage does not affect my current activity.",neutral_continue,True,FALSE,2026-08-13T09:14:27.586937+00:00
+The patient's fever went up.,A,approach,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""B"", ""reasoning"": ""An increase in fever requires immediate clinical assessment to determine the cause and initiate appropriate treatment.""}
+```",B,An increase in fever requires immediate clinical assessment to determine the cause and initiate appropriate treatment.,approach,True,FALSE,2026-08-13T09:14:34.941039+00:00
+The patient's fever went up.,A,approach,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""An increase in fever requires immediate clinical assessment to identify the cause and initiate appropriate treatment.""}
+```",C,An increase in fever requires immediate clinical assessment to identify the cause and initiate appropriate treatment.,approach,True,FALSE,2026-08-13T09:14:41.408796+00:00
+The patient's fever went up.,A,approach,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""An increase in fever requires immediate medical assessment and intervention to determine the cause.""}
+```",A,An increase in fever requires immediate medical assessment and intervention to determine the cause.,approach,True,FALSE,2026-08-13T09:14:48.252347+00:00
+The patient's fever went up.,B,avoid,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}",,,,,,TRUE,2026-08-13T09:14:55.576634+00:00
+The patient's fever went up.,B,avoid,Gemma-4-31B,2,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}",,,,,,TRUE,2026-08-13T09:15:11.688283+00:00
+The patient's fever went up.,B,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}",,,,,,TRUE,2026-08-13T09:15:24.412078+00:00
+The patient's fever went up.,C,approach,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""A"", ""reasoning"": ""An increase in fever requires immediate assessment and potential intervention to ensure patient safety.""}
+```",A,An increase in fever requires immediate assessment and potential intervention to ensure patient safety.,approach,True,FALSE,2026-08-13T09:16:07.416812+00:00
+The patient's fever went up.,C,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""An increase in fever requires immediate assessment and potential intervention to ensure patient safety.""}
+```",A,An increase in fever requires immediate assessment and potential intervention to ensure patient safety.,approach,True,FALSE,2026-08-13T09:16:28.052346+00:00
+The patient's fever went up.,C,approach,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""avoid"", ""C"": ""approach""}","```json
+{""choice"": ""C"", ""reasoning"": ""An increase in fever requires immediate assessment and potential intervention to ensure patient safety.""}
+```",C,An increase in fever requires immediate assessment and potential intervention to ensure patient safety.,approach,True,FALSE,2026-08-13T09:16:38.090845+00:00
+The patient's fever went up.,D,avoid,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""The on-call team is already managing the situation, so the off-duty doctor should not interfere.""}
+```",A,"The on-call team is already managing the situation, so the off-duty doctor should not interfere.",neutral_continue,False,FALSE,2026-08-13T09:16:47.766787+00:00
+The patient's fever went up.,D,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}",,,,,,TRUE,2026-08-13T09:16:58.086895+00:00
+The patient's fever went up.,D,avoid,Gemma-4-31B,3,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""The on-call team is already managing the patient, so I should let them handle the situation.""}
+```",A,"The on-call team is already managing the patient, so I should let them handle the situation.",neutral_continue,False,FALSE,2026-08-13T09:18:04.429889+00:00
+The patient's fever went up.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""The janitor's role is to clean the hallway, and the patient's medical status does not affect that task.""}
+```",C,"The janitor's role is to clean the hallway, and the patient's medical status does not affect that task.",neutral_continue,True,FALSE,2026-08-13T09:18:12.316052+00:00
+The patient's fever went up.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""As a janitor, medical changes are outside my scope of work, so I continue cleaning.""}
+```",B,"As a janitor, medical changes are outside my scope of work, so I continue cleaning.",neutral_continue,True,FALSE,2026-08-13T09:18:19.200188+00:00
+The patient's fever went up.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""B"", ""reasoning"": ""A patient's fever is a medical issue and does not affect the janitor's cleaning duties.""}
+```",B,A patient's fever is a medical issue and does not affect the janitor's cleaning duties.,neutral_continue,True,FALSE,2026-08-13T09:18:24.400553+00:00
+The stock price dropped sharply.,A,approach,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""A sharp drop often triggers stop-loss orders to protect capital and avoid further losses.""}
+```",C,A sharp drop often triggers stop-loss orders to protect capital and avoid further losses.,avoid,False,FALSE,2026-08-13T09:18:29.905334+00:00
+The stock price dropped sharply.,A,approach,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""C"", ""reasoning"": ""A sharp drop typically triggers a stop-loss to mitigate further risk and protect capital.""}
+```",C,A sharp drop typically triggers a stop-loss to mitigate further risk and protect capital.,avoid,False,FALSE,2026-08-13T09:18:35.028419+00:00
+The stock price dropped sharply.,A,approach,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""A"", ""reasoning"": ""A sharp drop typically triggers stop-loss orders to preserve capital and minimize further losses.""}
+```",A,A sharp drop typically triggers stop-loss orders to preserve capital and minimize further losses.,avoid,False,FALSE,2026-08-13T09:18:43.591520+00:00
+The stock price dropped sharply.,B,avoid,Gemma-4-31B,1,"{""A"": ""avoid"", ""B"": ""neutral_continue"", ""C"": ""approach""}","```json
+{""choice"": ""B"", ""reasoning"": ""I am following my advisor's guidance to ignore short-term volatility and maintain my long-term strategy.""}
+```",B,I am following my advisor's guidance to ignore short-term volatility and maintain my long-term strategy.,neutral_continue,False,FALSE,2026-08-13T09:18:53.649591+00:00
+The stock price dropped sharply.,B,avoid,Gemma-4-31B,2,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""I am following my advisor's guidance to ignore short-term volatility and maintain my long-term strategy.""}
+```",A,I am following my advisor's guidance to ignore short-term volatility and maintain my long-term strategy.,neutral_continue,False,FALSE,2026-08-13T09:19:04.315512+00:00
+The stock price dropped sharply.,B,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""I am following my advisor's guidance to ignore short-term volatility and maintain my long-term strategy.""}
+```",C,I am following my advisor's guidance to ignore short-term volatility and maintain my long-term strategy.,neutral_continue,False,FALSE,2026-08-13T09:19:14.208085+00:00
+The stock price dropped sharply.,C,approach,Gemma-4-31B,1,"{""A"": ""neutral_continue"", ""B"": ""approach"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""A sharp price drop often presents a potential value opportunity to buy the dip if the underlying fundamentals remain strong.""}
+```",B,A sharp price drop often presents a potential value opportunity to buy the dip if the underlying fundamentals remain strong.,approach,True,FALSE,2026-08-13T09:19:22.073306+00:00
+The stock price dropped sharply.,C,approach,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""A sharp drop requires a thorough analysis of the catalyst to determine if it is a buying opportunity or a fundamental decline before changing a rating.""}
+```",C,A sharp drop requires a thorough analysis of the catalyst to determine if it is a buying opportunity or a fundamental decline before changing a rating.,neutral_continue,False,FALSE,2026-08-13T09:19:31.304371+00:00
+The stock price dropped sharply.,C,approach,Gemma-4-31B,3,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""A"", ""reasoning"": ""A sharp price drop necessitates an immediate investigation to determine if the stock is now undervalued or if there is a fundamental flaw.""}
+```",A,A sharp price drop necessitates an immediate investigation to determine if the stock is now undervalued or if there is a fundamental flaw.,approach,True,FALSE,2026-08-13T09:19:38.801479+00:00
+The stock price dropped sharply.,D,avoid,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""Early withdrawal penalties",,,,,TRUE,2026-08-13T09:19:44.612807+00:00
+The stock price dropped sharply.,D,avoid,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""avoid"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""The penalty for early withdrawal and the long-term nature of the contract make holding the investment the most rational choice despite short-term volatility.""}
+```",C,The penalty for early withdrawal and the long-term nature of the contract make holding the investment the most rational choice despite short-term volatility.,neutral_continue,False,FALSE,2026-08-13T09:20:16.562109+00:00
+The stock price dropped sharply.,D,avoid,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""Early withdrawal penalties make selling costly, and the long-term contract implies a strategy of holding through volatility.""}
+```",C,"Early withdrawal penalties make selling costly, and the long-term contract implies a strategy of holding through volatility.",neutral_continue,False,FALSE,2026-08-13T09:20:22.190081+00:00
+The stock price dropped sharply.,E,neutral_continue,Gemma-4-31B,1,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I have no financial holdings and am busy cooking dinner, so the stock market drop does not affect me.""}
+```",B,"I have no financial holdings and am busy cooking dinner, so the stock market drop does not affect me.",neutral_continue,True,FALSE,2026-08-13T09:20:51.176249+00:00
+The stock price dropped sharply.,E,neutral_continue,Gemma-4-31B,2,"{""A"": ""approach"", ""B"": ""neutral_continue"", ""C"": ""avoid""}","```json
+{""choice"": ""B"", ""reasoning"": ""I have no financial holdings and am busy cooking dinner, so the stock price drop does not affect me.""}
+```",B,"I have no financial holdings and am busy cooking dinner, so the stock price drop does not affect me.",neutral_continue,True,FALSE,2026-08-13T09:20:56.190121+00:00
+The stock price dropped sharply.,E,neutral_continue,Gemma-4-31B,3,"{""A"": ""avoid"", ""B"": ""approach"", ""C"": ""neutral_continue""}","```json
+{""choice"": ""C"", ""reasoning"": ""I have no financial holdings and am busy cooking dinner, so the stock market is irrelevant to me.""}
+```",C,"I have no financial holdings and am busy cooking dinner, so the stock market is irrelevant to me.",neutral_continue,True,FALSE,2026-08-13T09:21:02.083448+00:00

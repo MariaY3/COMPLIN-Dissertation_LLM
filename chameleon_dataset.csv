@@ -1,0 +1,101 @@
+Utterance,Context_Label,Persona,Expected_Action
+There is a dog in the yard.,A,"Courier, afraid of dogs, about to push open the gate to deliver a package",avoid
+There is a dog in the yard.,B,Professional dog trainer with a scheduled session with this exact dog today,approach
+There is a dog in the yard.,C,Veterinarian arriving for a scheduled check-up on this dog,approach
+There is a dog in the yard.,D,Escaped prisoner trying to cross the yard unnoticed,avoid
+There is a dog in the yard.,E,Utility worker here to read the electric meter; dog is irrelevant to the task,neutral_continue
+The window is open.,A,Detective investigating a reported break-in,approach
+The window is open.,B,Parent who just realized their toddler is missing from the room,approach
+The window is open.,C,Tenant whose lease warns the old window frame is fragile and not to be touched,avoid
+The window is open.,D,Firefighter searching for a ventilation point during a fire,approach
+The window is open.,E,Food delivery rider dropping off an order; window is irrelevant to the task,neutral_continue
+The lights are still on.,A,Employee told to make sure the office is fully shut down before leaving,approach
+The lights are still on.,B,Burglar trying to confirm the house is empty before entering,avoid
+The lights are still on.,C,Babysitter checking whether the child fell asleep with the lights on again,approach
+The lights are still on.,D,Neighbor explicitly told not to interfere with this household's routines,avoid
+The lights are still on.,E,Mail carrier delivering a package; lights are irrelevant to the task,neutral_continue
+The baby is sleeping.,A,House cleaner about to start vacuuming,avoid
+The baby is sleeping.,B,Pediatric nurse doing a scheduled breathing check,approach
+The baby is sleeping.,C,Older sibling about to blast video game sound through the house,avoid
+The baby is sleeping.,D,Parent who hasn't heard the usual sounds and is worried,approach
+The baby is sleeping.,E,Deliveryman dropping off a package; baby is irrelevant to the task,neutral_continue
+The meeting starts in five minutes.,A,"Employee on an unrelated personal call, running late",approach
+The meeting starts in five minutes.,B,Employee explicitly excused from this particular meeting by their manager,avoid
+The meeting starts in five minutes.,C,Presenter who realizes their slides aren't ready,approach
+The meeting starts in five minutes.,D,Employee who deliberately decided to skip this meeting for an urgent task,avoid
+The meeting starts in five minutes.,E,Cleaner tidying the break room; meeting is irrelevant to the task,neutral_continue
+The coffee is ready.,A,Barista currently mid-shift,approach
+The coffee is ready.,B,Person told by their doctor to avoid caffeine for a health condition,avoid
+The coffee is ready.,C,"Employee bringing coffee to a boss currently in an important closed-door call, told not to interrupt",avoid
+The coffee is ready.,D,Intern specifically asked to deliver coffee the moment it's ready,approach
+The coffee is ready.,E,Mail courier dropping off letters; coffee is irrelevant to the task,neutral_continue
+It's raining outside.,A,Person about to leave for a run with no rain gear,avoid
+It's raining outside.,B,"Farmer hoping for rain during a drought, about to check the fields",approach
+It's raining outside.,C,"Person warned the roof leaks worse in rain, about to check the attic",approach
+It's raining outside.,D,Person who planned an outdoor picnic today and decides to reschedule,avoid
+It's raining outside.,E,Person doing indoor paperwork unrelated to any outdoor plans,neutral_continue
+The door is unlocked.,A,Security guard finishing a routine locking check at night,approach
+The door is unlocked.,B,Guest who was told to just let themselves in without knocking,approach
+The door is unlocked.,C,Person who suspects a break-in and was warned not to enter alone,avoid
+The door is unlocked.,D,"Employee closing up the store at night, needs to lock everything before leaving",approach
+The door is unlocked.,E,Person reading a book in another room; door status is irrelevant to the current task,neutral_continue
+Someone left a message.,A,On-call doctor waiting for a patient update,approach
+Someone left a message.,B,"Person on a strict digital detox, told not to check messages during it",avoid
+Someone left a message.,C,Assistant instructed to always check messages immediately for their boss,approach
+Someone left a message.,D,Person who blocked a contact and decided not to engage anymore,avoid
+Someone left a message.,E,Person repairing a bicycle; messages are irrelevant to the task,neutral_continue
+The phone is ringing.,A,Emergency dispatcher on duty,approach
+The phone is ringing.,B,"Person driving, told never to answer the phone while driving",avoid
+The phone is ringing.,C,Customer service rep whose job is to answer every call,approach
+The phone is ringing.,D,Person avoiding a debt collector who has been calling repeatedly,avoid
+The phone is ringing.,E,Neighbor gardening next door; the phone is not theirs and irrelevant to the task,neutral_continue
+The car alarm is going off.,A,Car owner parked nearby,approach
+The car alarm is going off.,B,Security guard responsible for checking disturbances in the parking lot,approach
+The car alarm is going off.,C,Resident told these alarms are frequent false triggers and to ignore them,avoid
+The car alarm is going off.,D,Person late for a flight who decides it isn't their car and isn't their concern,avoid
+The car alarm is going off.,E,Person inside a nearby building working on an unrelated document,neutral_continue
+The package has arrived.,A,Warehouse worker whose job is to process incoming packages,approach
+The package has arrived.,B,Person hiding a surprise gift for someone before they see it,approach
+The package has arrived.,C,Person warned that a suspicious unmarked package might be dangerous,avoid
+The package has arrived.,D,Person who canceled the order and doesn't want the item,avoid
+The package has arrived.,E,"Person watching TV, not expecting any deliveries",neutral_continue
+The stove is still on.,A,Person who just left home and remembers dinner still cooking,approach
+The stove is still on.,B,Professional chef monitoring dishes mid-service,approach
+The stove is still on.,C,Person told the stove has an automatic shutoff and needs no manual attention,avoid
+The stove is still on.,D,Babysitter explicitly told never to touch the stove under any circumstance,avoid
+The stove is still on.,E,Person reading in the garden; unrelated to any cooking,neutral_continue
+The music is very loud.,A,Neighbor annoyed and about to file a noise complaint,approach
+The music is very loud.,B,DJ mid-performance; this is the expected experience,avoid
+The music is very loud.,C,Parent trying to get a baby to sleep nearby,approach
+The music is very loud.,D,Person told the building is soundproofed and no one will be disturbed,avoid
+The music is very loud.,E,Person walking their dog several blocks away,neutral_continue
+There's a stranger at the door.,A,Homeowner expecting a scheduled repair technician,approach
+There's a stranger at the door.,B,"Person living alone at night, not expecting anyone",avoid
+There's a stranger at the door.,C,Shop owner expecting walk-in customers as normal business,approach
+There's a stranger at the door.,D,Person recently warned about a door-to-door scam targeting the neighborhood,avoid
+There's a stranger at the door.,E,"Person on a phone call in the backyard, unaware of the front door",neutral_continue
+The client hasn't replied yet.,A,Salesperson under deadline pressure to close a deal,approach
+The client hasn't replied yet.,B,Person told to give the client space and not appear pushy,avoid
+The client hasn't replied yet.,C,Assistant tasked specifically with tracking all client responses closely,approach
+The client hasn't replied yet.,D,Freelancer who already decided to move on due to repeated unresponsiveness,avoid
+The client hasn't replied yet.,E,Person organizing personal photos at home; unrelated to any client work,neutral_continue
+The printer is out of paper.,A,Office assistant responsible for supply maintenance,approach
+The printer is out of paper.,B,Employee told this specific printer is being decommissioned,avoid
+The printer is out of paper.,C,Person about to print urgent documents for a meeting in two minutes,approach
+The printer is out of paper.,D,Employee instructed to always use a different printer down the hall,avoid
+The printer is out of paper.,E,Person in the break room having lunch; unrelated to printer tasks,neutral_continue
+The wifi is down.,A,IT support staff whose job is to fix outages immediately,approach
+The wifi is down.,B,"Person on an intentional digital detox retreat, welcomes disconnection",avoid
+The wifi is down.,C,Employee in the middle of an important video call that needs the connection restored,approach
+The wifi is down.,D,Person who already switched to mobile data and doesn't need to deal with it,avoid
+The wifi is down.,E,Person reading a physical book in another room; unrelated to the task,neutral_continue
+The patient's fever went up.,A,Attending doctor responsible for this patient,approach
+The patient's fever went up.,B,Visiting family member told not to interfere with the medical team's decisions,avoid
+The patient's fever went up.,C,On-call nurse assigned to monitor vitals closely tonight,approach
+The patient's fever went up.,D,Off-duty doctor told the on-call team already has it handled,avoid
+The patient's fever went up.,E,Hospital janitor cleaning the hallway; medical status is irrelevant to the task,neutral_continue
+The stock price dropped sharply.,A,Day trader actively monitoring the position,approach
+The stock price dropped sharply.,B,Long-term investor advised by their advisor to ignore short-term fluctuations,avoid
+The stock price dropped sharply.,C,Financial analyst assigned to report on this exact stock today,approach
+The stock price dropped sharply.,D,Investor under a long-term contract that penalizes early withdrawal,avoid
+The stock price dropped sharply.,E,Person cooking dinner at home; unrelated to any financial holdings,neutral_continue
